@@ -1,5 +1,5 @@
 {
-  "name": "404-XMD",
+  "name": "DARK-XMD",
   "description": "Advanced WhatsApp bot with, AI features, and group management",
   "repository": "https://github.com/404unkown/404-XMD",
   "logo": "https://files.catbox.moe/rzmxet.png",
@@ -8,7 +8,7 @@
     "ownerNumber": {
       "description": "Your WhatsApp phone number (with country code, no + sign)",
       "required": true,
-      "value": "254712345678"
+      "value": "254736610297"
     },
     "sessionId": {
       "description": "Your session ID from pairing (format: _404_XMD_SESSION_<base64>)",
